@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+# SQLite database (rebuilt by database.py)
+claims.db
+.DS_Store

@@ -1,0 +1,6 @@
+[project]
+name = "travel-insurance-claims-triage-agent"
+version = "0.1.0"
+description = "Loads the travel-insurance claims data into SQLite"
+requires-python = ">=3.11"
+dependencies = []
